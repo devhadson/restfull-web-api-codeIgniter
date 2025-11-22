@@ -1,0 +1,2 @@
+INSERT INTO `azure_api_user` (`id`, `first_name`, `last_name`, `user`, `password`, `email`) VALUES (1, 'Hadson', 'Paredes', 'hadson', '123@a', 'hadson1@gmail.com');
+INSERT INTO `azure_api_user` (`id`, `first_name`, `last_name`, `user`, `password`, `email`) VALUES (2, 'Diego', 'Paredes', 'diego', '123@a', 'diego@gmail.com');
